@@ -24,7 +24,7 @@
 
 I'm a Data / Machine Learning Engineer graduate based in Bristol, UK, focused on reinforcement learning. Currently working on **Viskopic**, previously a Machine Learning Intern at Digibank, DBS.
 
-- 🔭 Currently building: **Multi-Armed Bandits**
+- 🔭 Currently researching: **Multi-Armed Bandits**
 - 🌱 Currently learning: **World Models**
 - 👯 Looking to collaborate on: **Adversarial Verification Systems for Negotiating Agents**
 - 💬 Ask me about: **Multi-Armed Bandits**
